@@ -56,6 +56,7 @@ namespace OE.ALGA.Paradigmak
     }
     public class TaroloMegteltKivetel : Exception
     {
+
     }
 
     public interface IFuggo
@@ -67,6 +68,7 @@ namespace OE.ALGA.Paradigmak
     {
         public FuggoFeladatTarolo(int meret) : base(meret)
         {
+
         }
 
         public override void MindentVegrehajt()
