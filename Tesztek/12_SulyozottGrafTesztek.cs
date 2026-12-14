@@ -1,6 +1,5 @@
 ﻿using NUnit.Framework;
 using OE.ALGA.Adatszerkezetek;
-using OE.ALGA.Adatszerkezetek.OE.ALGA.Adatszerkezetek.OE.ALGA.Adatszerkezetek;
 
 namespace OE.ALGA.Tesztek.Adatszerkezetek
 {
